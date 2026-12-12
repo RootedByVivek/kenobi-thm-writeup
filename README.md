@@ -331,16 +331,16 @@ cat root.txt
 
 ```mermaid
 flowchart TD
-    A[Nmap scan] -->|FTP 21, SSH 22, HTTP 80, rpcbind 111, SMB 139/445, NFS 2049| B[enum4linux + smbclient]
-    B -->|anonymous share| C[log.txt leaks kenobi's SSH keygen + ProFTPD config]
-    C --> D[showmount -e reveals /var NFS export]
-    D -->|CVE-2015-3306 mod_copy| E[id_rsa copied to /var/tmp via SITE CPFR/CPTO]
-    E -->|mount NFS /var locally| F[Retrieve id_rsa]
-    F -->|SSH as kenobi| G[user.txt captured]
-    G -->|find -perm -u=s| H[/usr/bin/menu SUID binary found]
-    H -->|strings reveals unqualified curl/uname/ifconfig| I[PATH hijack: fake curl]
-    I --> J[Root shell]
-    J --> K[root.txt captured]
+    A["Nmap scan"] -->|FTP 21, SSH 22, HTTP 80, rpcbind 111, SMB 139/445, NFS 2049| B["enum4linux + smbclient"]
+    B -->|anonymous share| C["log.txt leaks kenobi's SSH keygen + ProFTPD config"]
+    C --> D["showmount -e reveals /var NFS export"]
+    D -->|CVE-2015-3306 mod_copy| E["id_rsa copied to /var/tmp via SITE CPFR/CPTO"]
+    E -->|mount NFS /var locally| F["Retrieve id_rsa"]
+    F -->|SSH as kenobi| G["user.txt captured"]
+    G -->|find -perm -u=s| H["/usr/bin/menu SUID binary found"]
+    H -->|strings reveals unqualified curl/uname/ifconfig| I["PATH hijack: fake curl"]
+    I --> J["Root shell"]
+    J --> K["root.txt captured"]
 ```
 
 ---
