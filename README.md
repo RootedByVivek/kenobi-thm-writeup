@@ -16,8 +16,8 @@ This repository is the companion technical writeup, with full command history an
 ## 📑 Table of Contents
 
 - [Overview](#-overview)
-- [Lab Information](https://github.com/RootedByVivek/kenobi-thm-writeup/edit/main/README.md#%EF%B8%8F-lab-information)
-- [Tools Used](https://github.com/RootedByVivek/kenobi-thm-writeup/edit/main/README.md#%EF%B8%8F-tools-used)
+- [Lab Information](https://github.com/RootedByVivek/kenobi-thm-writeup#%EF%B8%8F-lab-information)
+- [Tools Used](https://github.com/RootedByVivek/kenobi-thm-writeup#%EF%B8%8F-tools-used)
 - [Methodology](#-methodology)
   - [1. Reconnaissance — Nmap](#1-reconnaissance--nmap)
   - [2. Enumerating Samba](#2-enumerating-samba)
@@ -32,8 +32,8 @@ This repository is the companion technical writeup, with full command history an
 - [Room Questions & Answers](#-room-questions--answers)
 - [Attack Chain](#-attack-chain)
 - [Findings Summary](#-findings-summary)
-- [Remediation](https://github.com/RootedByVivek/kenobi-thm-writeup/edit/main/README.md#%EF%B8%8F-remediation)
-- [Disclaimer](https://github.com/RootedByVivek/kenobi-thm-writeup/edit/main/README.md#%EF%B8%8F-disclaimer)
+- [Remediation](https://github.com/RootedByVivek/kenobi-thm-writeup#%EF%B8%8F-remediation)
+- [Disclaimer](https://github.com/RootedByVivek/kenobi-thm-writeup#%EF%B8%8F-disclaimer)
 
 ---
 
